@@ -39,22 +39,6 @@ The engine is constructed in vertical slices, composing independent algorithms i
 
 ---
 
-### Quickstart
-
-Clone the repository and run the current engine inside an isolated virtual environment:
-
-```bash
-git clone [https://github.com/](https://github.com/)<your-username>/chinese-postman-gis.git
-cd chinese-postman-gis
-
-# Create and activate a clean virtual environment (Git Bash on Windows)
-python -m venv .venv
-source .venv/Scripts/activate
-
-# Run the current implementation on the 4-node toy graph
-python postman.py
-```
-
 ### Repository Structure
 
 ```text
